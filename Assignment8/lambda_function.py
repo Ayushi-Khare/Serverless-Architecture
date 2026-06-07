@@ -4,7 +4,7 @@ comprehend = boto3.client('comprehend')
 
 def lambda_handler(event, context):
 
-    text = "I love AWS and serverless computing."
+    text = event.get("review", "")
 
     response = comprehend.detect_sentiment(
         Text=text,

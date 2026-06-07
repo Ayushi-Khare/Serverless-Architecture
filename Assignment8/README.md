@@ -29,4 +29,4 @@ Lambda successfully identified sentiment as:
 ![alt text](<Screenshot (312).png>)
 ![alt text](<Screenshot (314).png>)
 ![alt text](<Screenshot (315).png>)
-![alt text](<Screenshot (317).png>)
+![alt text](<Screenshot (318).png>)
